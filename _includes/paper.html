@@ -1,0 +1,13 @@
+{% assign paper = include.paper %}
+<article class="paper">
+  <p class="paper-meta">{{ paper.year }} · {{ paper.venue | escape }}</p>
+  <{{ include.heading }}><a href="{{ paper.url }}">{{ paper.title | escape }}</a></{{ include.heading }}>
+  <p class="paper-authors">{{ paper.authors | escape }}</p>
+  {% if paper.project or paper.dataset or paper.code %}
+    <ul class="paper-links" aria-label="Related resources">
+      {% if paper.project %}<li><a href="{{ paper.project | relative_url }}">Project</a></li>{% endif %}
+      {% if paper.dataset %}<li><a href="{{ paper.dataset | relative_url }}">Dataset</a></li>{% endif %}
+      {% if paper.code %}<li><a href="{{ paper.code }}">Code</a></li>{% endif %}
+    </ul>
+  {% endif %}
+</article>

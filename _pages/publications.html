@@ -1,0 +1,21 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+description: Selected papers on field robotics, autonomous vehicles, and sensor calibration.
+wide: true
+---
+{% assign years = site.data.publications | group_by: 'year' %}
+<div class="publication-groups">
+  {% for year in years %}
+    <section class="publication-year" aria-labelledby="year-{{ year.name }}">
+      <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
+      <div class="paper-list">
+        {% for paper in year.items %}
+          {% include paper.html paper=paper heading='h3' %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+</div>
+<p class="archive-links"><a href="https://scholar.google.com/citations?user=vnsFRJUAAAAJ&amp;hl=en">Google Scholar</a></p>

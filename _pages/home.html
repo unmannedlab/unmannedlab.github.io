@@ -1,0 +1,65 @@
+---
+layout: default
+permalink: /
+description: Field robotics and autonomous ground and aerial systems at Texas A&M University.
+---
+<section class="hero" aria-labelledby="home-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Texas A&amp;M University</p>
+    <h1 id="home-title">Unmanned <br>Systems Lab</h1>
+    <p>We develop and field-test autonomous ground and aerial robots, with research in perception, mapping, localization, planning, and control.</p>
+    <div class="actions">
+      <a class="button" href="{{ '/research/' | relative_url }}">Explore research</a>
+      <a class="button button-secondary" href="{{ '/datasets/' | relative_url }}">Browse datasets</a>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <img src="{{ '/assets/images/carousel/warthog.jpg' | relative_url }}" width="640" height="480" fetchpriority="high" alt="The lab’s Clearpath Warthog during off-road field testing">
+    <figcaption>Clearpath Warthog · Off-road field testing</figcaption>
+  </figure>
+</section>
+
+<section class="home-section" aria-labelledby="featured-title">
+  <div class="section-heading">
+    <h2 id="featured-title">Featured research</h2>
+    <a href="{{ '/research/' | relative_url }}">All projects</a>
+  </div>
+  <div class="card-grid">
+    {% assign featured = site.data.publications | where_exp: 'paper', 'paper.feature_image != nil' | sort: 'feature_order' %}
+    {% for paper in featured %}
+      <article class="project-card">
+        <img src="{{ paper.feature_image | relative_url }}" alt="" loading="lazy">
+        <div class="card-copy">
+          <p class="eyebrow">{{ paper.topic | escape }}</p>
+          <h3><a href="{{ paper.project | default: paper.dataset | relative_url }}">{{ paper.feature_title | escape }}</a></h3>
+          <p>{{ paper.summary | escape }}</p>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="papers-title">
+  <div class="section-heading">
+    <h2 id="papers-title">Recent papers</h2>
+    <a href="{{ '/publications/' | relative_url }}">All publications</a>
+  </div>
+  <div class="paper-list">
+    {% for paper in site.data.publications limit: 3 %}
+      {% include paper.html paper=paper heading='h3' %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="platforms-title">
+  <div class="section-heading"><h2 id="platforms-title">Research platforms</h2></div>
+  <div class="platform-grid">
+    {% for photo in site.data.carousel %}
+      {% if photo.file == '/assets/images/carousel/warthog.jpg' %}{% continue %}{% endif %}
+      <figure>
+        <img src="{{ photo.file | relative_url }}" width="640" height="480" alt="" loading="lazy">
+        <figcaption>{{ photo.caption | escape }}</figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+</section>

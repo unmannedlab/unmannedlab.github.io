@@ -7,8 +7,6 @@ thumbnail: /assets/images/offroad_global_nav/warthog_field.jpg
 <p align="center">
 <a href="https://www.tamu.edu/"><img src="/assets/images/rellis_3d/tamu_logo.png" alt="Texas A&M University" height="90px" width="450px"></a>&emsp;&emsp;&emsp;&emsp;<a href="https://www.arl.army.mil/"><img src="/assets/images/rellis_3d/arl_logo.png" alt="DEVCOM Army Research Laboratory" height="90px" width="270px"></a></p>
 <p align="center">
-Kasi Viswanath<sup>1</sup>, Jason M. Gregory<sup>2</sup>, Shaunak Kolhe<sup>1</sup> and Srikanth Saripalli<sup>1</sup><br>
-1. <a href="https://www.tamu.edu/">Texas A&M University; </a>&emsp;2. <a href="https://www.arl.army.mil/">DEVCOM Army Research Laboratory</a><br>
 <a href="https://arxiv.org/abs/2607.23743">[Paper]</a> <a href="https://huggingface.co/datasets/anony-008/offroad-global-nav">[Dataset]</a>
 </p>
 
@@ -114,4 +112,4 @@ The dataset is released under [CC BY-NC 4.0](https://creativecommons.org/license
 
 [GO: The Great Outdoors Multimodal Dataset](https://arxiv.org/abs/2501.19274)
 
-[RELLIS-3D: A Multi-modal Dataset for Off-Road Robotics](https://unmannedlab.github.io/research/RELLIS-3D)
+[RELLIS-3D: A Multi-modal Dataset for Off-Road Robotics]({{ '/research/RELLIS-3D' | relative_url }})

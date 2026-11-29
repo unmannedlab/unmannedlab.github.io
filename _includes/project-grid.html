@@ -1,0 +1,15 @@
+<div class="card-grid">
+  {% for project in include.projects %}
+    {% assign thumbnail = project.thumbnail | default: project.feature_image %}
+    {% assign title = project.feature_title | default: project.title %}
+    {% assign url = project.dataset | default: project.url %}
+    <article class="project-card">
+      {% if thumbnail %}
+        <img src="{{ thumbnail | relative_url }}" alt="" loading="lazy">
+      {% endif %}
+      <div class="card-copy">
+        <h2><a href="{{ url | relative_url }}">{{ title | escape }}</a></h2>
+      </div>
+    </article>
+  {% endfor %}
+</div>

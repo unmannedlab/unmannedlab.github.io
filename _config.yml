@@ -23,7 +23,7 @@ email: sri@fastmail.fm
 description: >- # this means to ignore newlines until "baseurl:"
   Unmanned Systems Lab, Texas A&M University
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://unmannedlab.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://unmannedlab.org" # the base hostname & protocol for your site, e.g. http://example.com
 
 
 # Build settings

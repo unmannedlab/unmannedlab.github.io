@@ -1,0 +1,29 @@
+---
+layout: page
+title: Datasets
+permalink: /datasets/
+description: Field data and benchmarks for off-road and urban autonomy.
+wide: true
+---
+{% assign datasets = site.data.publications | where_exp: 'paper', 'paper.dataset_title != nil' %}
+<div class="resource-grid">
+  {% for paper in datasets %}
+    <article class="resource-card">
+      <p class="eyebrow">{{ paper.topic | escape }}</p>
+      <h2>{{ paper.dataset_title | escape }}</h2>
+      <p>{{ paper.summary | escape }}</p>
+      <ul class="paper-links" aria-label="Dataset resources">
+        <li><a href="{{ paper.dataset | relative_url }}">Dataset access</a></li>
+        <li><a href="{{ paper.url }}">Paper</a></li>
+        {% if paper.project %}<li><a href="{{ paper.project | relative_url }}">Project</a></li>{% endif %}
+      </ul>
+    </article>
+  {% endfor %}
+  <article class="resource-card">
+    <p class="eyebrow">Roadside perception</p>
+    <h2>Roadside LiDAR Dataset</h2>
+    <p>LiDAR data collected from roadside sensors for studying traffic and work-zone perception.</p>
+    <a href="{{ '/research/Roadside-LiDAR' | relative_url }}">Project and data</a>
+  </article>
+</div>
+<p class="archive-links"><a href="https://github.com/{{ site.external-links.github }}">Browse lab software on GitHub</a></p>

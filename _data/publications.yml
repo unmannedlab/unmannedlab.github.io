@@ -1,0 +1,159 @@
+# Keep entries newest first. Use the venue year, or the preprint year for unpublished work.
+- title: "RadGeoLoc: Radar Geolocalization via Particle Filtering"
+  year: 2026
+  venue: arXiv preprint
+  authors: Shaunak Kolhe, Peng Jiang, Kasi Viswanath, Srikanth Saripalli
+  url: https://arxiv.org/abs/2610.27310
+
+- title: Learning Traversability for Long Horizon Off-Road Navigation
+  year: 2026
+  venue: IEEE Robotics and Automation Letters (accepted)
+  authors: Kasi Viswanath, Jason M. Gregory, Shaunak Kolhe, Srikanth Saripalli
+  url: https://arxiv.org/abs/2607.23743
+  project: /research/long-horizon-traversability
+  dataset: https://huggingface.co/datasets/anony-008/offroad-global-nav
+  dataset_title: Off-Road Global Navigation
+  topic: Off-road navigation
+  summary: Satellite imagery, aerial LiDAR, and human driving traces for learning long-range off-road routes.
+  feature_order: 1
+  feature_image: /assets/images/offroad_global_nav/warthog_field.jpg
+  feature_title: Long-horizon off-road navigation
+
+- title: "GO: The Great Outdoors Multimodal Dataset"
+  year: 2026
+  venue: IEEE Intelligent Vehicles Symposium (accepted)
+  authors: Peng Jiang, Kasi Viswanath, Akhil Nagariya, George Chustz, Maggie Wigness, Philip Osteen, Timothy Overbye, Christian Ellis, Long Quang, Jia Huang, Srikanth Saripalli
+  url: https://arxiv.org/abs/2501.19274
+  dataset: https://unmannedlab.org/the-great-outdoors-dataset/
+  dataset_title: The Great Outdoors (GO)
+  topic: Off-road perception
+  summary: Six sensor modalities, including radar and thermal imaging, with semantic annotations and GPS traces from unstructured terrain.
+  feature_order: 3
+  feature_image: /assets/images/great-outdoors/field-collection.jpg
+  feature_title: The Great Outdoors (GO) Dataset
+
+- title: "Pushing Radar Odometry Beyond the Pavement: Current Capabilities and Challenges"
+  year: 2026
+  venue: arXiv preprint
+  authors: Shaunak Kolhe, Peng Jiang, Maggie Wigness, Philip Osteen, Timothy Overbye, Christian Ellis, Srikanth Saripalli
+  url: https://arxiv.org/abs/2604.24674
+
+- title: "Learning Autonomy: Off-Road Navigation Enhanced by Human Input"
+  year: 2025
+  venue: IFAC-PapersOnLine
+  authors: Akhil Nagariya, Dimitar Filev, Srikanth Saripalli, Gaurav Pandey
+  url: https://doi.org/10.1016/j.ifacol.2025.07.024
+
+- title: "AnyTraverse: An off-road traversability framework with VLM and human operator in the loop"
+  year: 2025
+  venue: arXiv preprint
+  authors: Sattwik Sahu, Agamdeep Singh, Karthik Nambiar, Srikanth Saripalli, P.B. Sujit
+  url: https://arxiv.org/abs/2506.16826
+
+- title: "Trailblazer: Learning offroad costmaps for long range planning"
+  year: 2025
+  venue: arXiv preprint
+  authors: Kasi Viswanath, Felix Sanchez, Timothy Overbye, Jason M. Gregory, Srikanth Saripalli
+  url: https://arxiv.org/abs/2505.09739
+
+- title: "Ultra-Wideband Technology for Improved Detection of Vulnerable Road Users in Urban Settings: Dataset and Evaluation"
+  year: 2025
+  venue: IEEE Transactions on Intelligent Vehicles
+  authors: Jia Huang, Alvika Gautam, Junghun Choi, Srikanth Saripalli
+  url: https://doi.org/10.1109/TIV.2024.3521215
+  dataset: https://github.com/unmannedlab/UWB_Dataset
+  dataset_title: WiDEVIEW
+  topic: Urban perception
+  summary: Synchronized ultra-wideband, camera, LiDAR, and GPS/IMU data for studying pedestrian–vehicle interactions.
+
+- title: "ROSS: Radar Off-Road Semantic Segmentation"
+  year: 2024
+  venue: Experimental Robotics
+  authors: Peng Jiang, Srikanth Saripalli
+  url: https://arxiv.org/abs/2310.13551
+
+- title: "TIAND: A Multimodal Dataset for Autonomy on Indian Roads"
+  year: 2024
+  venue: IEEE Intelligent Vehicles Symposium
+  authors: Nitish Kumar, Abhilash S, Abhishek Thakur, Omkarthikeya Gopi, Ayush Dasgupta, Arpitha Algole, Bhaskar Anand, Venkata Satyanand Mutnuri, Santhosh Reddy, Naga Praveen Babu Mannam, Srikanth Saripalli, Rajalakshmi Pachamuthu
+  url: https://doi.org/10.1109/IV55156.2024.10588583
+  dataset: https://tihan.iith.ac.in/TiAND.html
+  dataset_title: TIAND
+  topic: Urban perception
+  summary: Multimodal driving data from roads in and around Hyderabad for studying object detection across traffic and road conditions.
+
+- title: Online Multi Camera-IMU Calibration
+  year: 2022
+  venue: IEEE International Symposium on Safety, Security, and Rescue Robotics
+  authors: Jacob Hartzer, Srikanth Saripalli
+  url: https://arxiv.org/abs/2209.13821
+  project: /research/multi-cam-IMU-calibration
+
+- title: "G-VOM: A GPU Accelerated Voxel Off-Road Mapping System"
+  year: 2022
+  venue: IEEE Intelligent Vehicles Symposium
+  authors: Timothy Overbye, Srikanth Saripalli
+  url: https://arxiv.org/abs/2109.13176
+  code: https://github.com/unmannedlab/G-VOM
+
+- title: "ROOAD: RELLIS Off-road Odometry Analysis Dataset"
+  year: 2022
+  venue: IEEE Intelligent Vehicles Symposium
+  authors: George Chustz, Srikanth Saripalli
+  url: https://arxiv.org/abs/2109.08228
+  dataset: https://github.com/unmannedlab/ROOAD
+  dataset_title: ROOAD
+  topic: Off-road localization
+  summary: Time-synchronized monocular camera and inertial data for evaluating off-road odometry.
+
+- title: Target-free Extrinsic Calibration of a 3D-Lidar and an IMU
+  year: 2021
+  venue: IEEE International Conference on Multisensor Fusion and Integration
+  authors: Subodh Mishra, Gaurav Pandey, Srikanth Saripalli
+  url: https://arxiv.org/abs/2104.12280
+  project: /research/CrossCalib
+  code: https://github.com/unmannedlab/imu_lidar_calibration
+
+- title: "RELLIS-3D Dataset: Data, Benchmarks and Analysis"
+  year: 2021
+  venue: IEEE International Conference on Robotics and Automation
+  authors: Peng Jiang, Philip Osteen, Maggie Wigness, Srikanth Saripalli
+  url: https://arxiv.org/abs/2011.12954
+  project: /research/RELLIS-3D
+  dataset: https://github.com/unmannedlab/RELLIS-3D
+  dataset_title: RELLIS-3D
+  topic: Off-road perception
+  summary: Annotated LiDAR scans and camera images from the Texas A&M RELLIS campus for off-road semantic segmentation.
+  feature_order: 2
+  feature_image: /assets/images/rellis_3d/data_example.png
+  feature_title: RELLIS-3D
+
+- title: "LiDARNet: A Boundary-Aware Domain Adaptation Model for Point Cloud Semantic Segmentation"
+  year: 2021
+  venue: IEEE International Conference on Robotics and Automation
+  authors: Peng Jiang, Srikanth Saripalli
+  url: https://arxiv.org/abs/2003.01174
+  project: /research/LiDARNet
+  dataset: /research/SemanticUSL
+  dataset_title: SemanticUSL
+  topic: LiDAR segmentation
+  summary: Annotated LiDAR point clouds for studying how semantic segmentation models transfer between environments.
+
+- title: Collaborative Localization for Micro Aerial Vehicles
+  year: 2021
+  venue: IEEE Access
+  authors: Sai H. Vemprala, Srikanth Saripalli
+  url: https://doi.org/10.1109/ACCESS.2021.3074537
+
+- title: Experimental Evaluation of 3D-LIDAR Camera Extrinsic Calibration
+  year: 2020
+  venue: IEEE/RSJ International Conference on Intelligent Robots and Systems
+  authors: Subodh Mishra, Philip Osteen, Gaurav Pandey, Srikanth Saripalli
+  url: https://arxiv.org/abs/2007.01959
+  project: /research/CrossCalib
+
+- title: Monocular Vision based Collaborative Localization for Micro Aerial Vehicle Swarms
+  year: 2018
+  venue: International Conference on Unmanned Aircraft Systems
+  authors: Sai Vemprala, Srikanth Saripalli
+  url: https://arxiv.org/abs/1804.02510

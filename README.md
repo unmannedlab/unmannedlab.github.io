@@ -25,6 +25,12 @@ UNMANNEDLAB.GITHUB.IO
 
 In general, you should only be editing the `_research` and `_people` folder. Both of these folders are markdown, which means you can edit it in and text editor easily. 
 
+## Publications and datasets
+
+Add papers to `_data/publications.yml` in newest-first order. Each record includes a title, year, venue, authors, and a paper URL. Use the publication year and venue for published work and label unpublished work as a preprint. The homepage displays the first three records.
+
+Optional project, dataset, and code links appear with the paper. To list a dataset on the Datasets page, also supply its name (`dataset_title`), topic, and a short summary. The homepage's featured projects use the optional `feature_order`, `feature_image`, and `feature_title` fields.
+
 # Profile Page
 
 ## Update Photo

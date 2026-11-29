@@ -1,21 +1,15 @@
-<footer class="footer">
-    <div class="footer-container">
-        <div class="container">
-            <div class="section left">
-                &#169; 2022 Unmanned Systems Lab <br>
-                Dept. of Mechanical Engineering <br>
-                Texas A&M University
-            </div>
-            <div class="section centerd">
-                <br>
-                {% include external-links.html %}
-            </div>
-            <div class="section right">
-                3123 TAMU<br>College Station, TX<br> 77845-3123
-            </div>
-        </div>
+<footer class="site-footer">
+  <div class="wrapper footer-inner">
+    <div>
+      <strong>{{ site.title }}</strong>
+      <p>Department of Mechanical Engineering · Texas A&amp;M University<br>College Station, TX</p>
     </div>
+    <nav aria-label="Footer navigation">
+      <a href="mailto:{{ site.external-links.email }}">Email</a>
+      <a href="https://github.com/{{ site.external-links.github }}">GitHub</a>
+      <a href="https://www.youtube.com/{{ site.external-links.youtube }}">YouTube</a>
+      <a href="{{ '/allnews/' | relative_url }}">News archive</a>
+      <a href="{{ '/feed/research.xml' | relative_url }}">RSS</a>
+    </nav>
+  </div>
 </footer>
-
-<script src="{{ site.url }}{{ site.baseurl }}/js/jquery.slim.min.js"></script>
-<script src="{{ site.url }}{{ site.baseurl }}/js/bootstrap.min.js"></script>

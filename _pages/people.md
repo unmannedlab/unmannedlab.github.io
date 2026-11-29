@@ -2,48 +2,28 @@
 layout: page
 title: People
 permalink: /people/
+wide: true
 ---
+<section class="people-section" aria-labelledby="pi-title">
+  <h2 id="pi-title">Principal investigator</h2>
+  <article class="person-card">
+    <img src="{{ '/people/images/sri.jpeg' | relative_url }}" alt="" width="240" height="240">
+    <h3><a href="https://engineering.tamu.edu/mechanical/profiles/saripalli-srikanth.html">Dr. Srikanth Saripalli</a></h3>
+    <p>Professor, Mechanical Engineering</p>
+  </article>
+</section>
 
-<link rel="stylesheet" type="text/css" href="/assets/css/people.css">
-
-# Principal Investigator
-
- <div class="flex-container">
-    <div class="person">
-        <a class="person-thumbnail" style="background-image: url(images/sri.jpeg); min-height: 260px;" href="https://engineering.tamu.edu/mechanical/profiles/saripalli.html"></a>
-        <div class="person-title">
-            <h2 class="person-name"><a href="https://engineering.tamu.edu/mechanical/profiles/saripalli.html">Dr. Srikanth Saripalli</a></h2>
-            <p>Professor</p>
-        </div>
-    </div>
-</div> 
-
-<br>
-
-# Graduate Students
-
-<div class="flex-container">
-{% for people in site.people %}
-    {% if people.show_profile %}
-        <div class="person">
-            <a class="person-thumbnail" style="background-image: url(images/{{people.image}}); background-size: 200px 200px;" href="{{people.url}}"></a>
-            <div class="person-title">
-                <h2 class="person-name"><a href="{{people.url}}">{{people.title}}</a></h2>
-                <p>{{people.type}}</p>
-            </div>
-        </div>
-    {% else %}
-        <div class="person">
-            <img src="images/{{people.image}}" class="person-thumbnail">
-            <div class="person-title">
-                <h2 class="person-name">{{people.title}}</h2>
-                <p>{{people.type}}</p>
-            </div>
-        </div>
-    {% endif %}
-{% endfor %}
-</div>
-
-
-<br>
-<h1><a href="/alumni/"> Alumni & Former Students </a></h1>
+<section class="people-section" aria-labelledby="profiles-title">
+  <h2 id="profiles-title">Lab member profiles</h2>
+  <div class="people-grid">
+    {% for person in site.people %}
+      <article class="person-card">
+        {% if person.image %}
+          <img src="{{ '/people/images/' | append: person.image | relative_url }}" alt="" width="240" height="240" loading="lazy">
+        {% endif %}
+        <h3>{% if person.show_profile %}<a href="{{ person.url | relative_url }}">{{ person.title | escape }}</a>{% else %}{{ person.title | escape }}{% endif %}</h3>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+<p class="archive-links"><a href="{{ '/alumni/' | relative_url }}">Alumni and former students</a></p>

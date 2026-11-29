@@ -7,7 +7,7 @@ wide: true
 <section class="people-section" aria-labelledby="pi-title">
   <h2 id="pi-title">Principal investigator</h2>
   <article class="person-card">
-    <img src="{{ '/people/images/sri.jpeg' | relative_url }}" alt="" width="240" height="240">
+    <img src="{{ '/people/images/headshot_2026.jpg' | relative_url }}" alt="" width="240" height="240">
     <h3><a href="https://engineering.tamu.edu/mechanical/profiles/saripalli-srikanth.html">Dr. Srikanth Saripalli</a></h3>
     <p>Professor, Mechanical Engineering</p>
   </article>

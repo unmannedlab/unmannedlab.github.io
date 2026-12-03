@@ -7,7 +7,7 @@ thumbnail: /assets/images/offroad_global_nav/warthog_field.jpg
 <p align="center">
 <a href="https://www.tamu.edu/"><img src="/assets/images/rellis_3d/tamu_logo.png" alt="Texas A&M University" height="90px" width="450px"></a>&emsp;&emsp;&emsp;&emsp;<a href="https://www.arl.army.mil/"><img src="/assets/images/rellis_3d/arl_logo.png" alt="DEVCOM Army Research Laboratory" height="90px" width="270px"></a></p>
 <p align="center">
-<a href="https://arxiv.org/abs/2607.23743">[Paper]</a> <a href="https://huggingface.co/datasets/anony-008/offroad-global-nav">[Dataset]</a>
+<a href="https://arxiv.org/abs/2607.23743">[Paper]</a> <a href="https://huggingface.co/datasets/anony-008/offroad-global-nav">[Dataset]</a> <a href="https://github.com/unmannedlab/OGNav">[Code]</a> 
 </p>
 
 <style>

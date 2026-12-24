@@ -120,7 +120,9 @@
   authors: Peng Jiang, Philip Osteen, Maggie Wigness, Srikanth Saripalli
   url: https://arxiv.org/abs/2011.12954
   project: /research/RELLIS-3D
-  dataset: https://github.com/unmannedlab/RELLIS-3D
+  dataset: https://unmannedlab.org/RELLIS-3D/
+  devkit: https://unmannedlab.org/RELLIS-3D/devkit/
+  code: https://github.com/unmannedlab/rellis3d-devkit
   dataset_title: RELLIS-3D
   topic: Off-road perception
   summary: Annotated LiDAR scans and camera images from the Texas A&M RELLIS campus for off-road semantic segmentation.

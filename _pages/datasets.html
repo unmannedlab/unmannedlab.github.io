@@ -15,6 +15,7 @@ wide: true
       <ul class="paper-links" aria-label="Dataset resources">
         <li><a href="{{ paper.dataset | relative_url }}">Dataset access</a></li>
         <li><a href="{{ paper.url }}">Paper</a></li>
+        {% if paper.devkit %}<li><a href="{{ paper.devkit | relative_url }}">Devkit</a></li>{% endif %}
         {% if paper.project %}<li><a href="{{ paper.project | relative_url }}">Project</a></li>{% endif %}
       </ul>
     </article>
